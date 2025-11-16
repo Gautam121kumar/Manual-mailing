@@ -1,0 +1,85 @@
+{
+  "name": "Main-workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "sendTo": "gk4946863@gmail.com",
+        "subject": "Testing",
+        "emailType": "text",
+        "message": "This is the testing message.",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        -80,
+        -112
+      ],
+      "id": "9c7a4b5b-3bfa-465b-ae2c-13b69bd30f0b",
+      "name": "Send a message",
+      "webhookId": "e397d78a-7640-4c11-912c-d6790a9de87c",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "qedE3IUKZLRf6jSL",
+          "name": "Gmail account 6"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "This workflow is simple to use,\nFirst: add your credentials in \"send a message\" and all the details \nSecond: click on Trigger button it will send the message    ",
+        "height": 112,
+        "width": 288,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        128,
+        -32
+      ],
+      "typeVersion": 1,
+      "id": "9be5681a-484f-4be1-9975-79b1fc60daba",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -288,
+        -112
+      ],
+      "id": "6e8d2365-952a-42cb-98e2-e52c6c43fb74",
+      "name": "Trigger button"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Trigger button": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "73bf3644-8e6f-4f80-b926-0ac8fc378ddf",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "03913c88369dfa9df977a1b2e44530a2d0291a0b64a9afa4cdb35ccef6f7ad75"
+  },
+  "id": "Kk0RRVUK8Vn60zaG",
+  "tags": []
+}
